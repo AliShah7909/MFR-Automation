@@ -1,0 +1,20 @@
+# ============================================================
+#  NEVER commit real data. Block every Excel file by default.
+# ============================================================
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+
+# ...but DO allow the fake sample file so people can test the tool
+!SAMPLE - *.xlsx
+
+# The output tab is written back into the workbook, nothing extra to ignore.
+
+# Python noise
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+~$*
